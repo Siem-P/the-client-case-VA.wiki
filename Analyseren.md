@@ -1,0 +1,1 @@
+Analysering van de opdracht
