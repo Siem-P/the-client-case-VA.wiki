@@ -19,3 +19,16 @@ Vervolgens ben ik verder gegaan met twee `<nav>`'s. Deze keuze heb ik gemaakt, o
 
 Hiervoor heb ik een grid gebruikt. Deze techniek heb ik gebruikt, omdat ik met de Code-challenges heb geleerd dat het eigenlijk best wel makkelijk, maar ook interessant is om gebruik van te maken.
 
+<hr>
+
+## Responsives (Desktop, Tablet, Mobile)
+
+De website moet natuurlijk wel responsive zijn. Hoewel ik daar begin voor heb gemaakt, is het helaas nog in de bouw. Alleen de Desktop versie is werkend.
+
+Ik heb tot op kort nog een design wijziging doorgevoerd, waarbij eerst veel de rozige kleur werd gebruikt in de content pagina. Nu heb ik dat veranderd naar een witte/grijzige tint en ziet het er rustiger uit op de pagina.
+
+Zie foto:
+
+<img src="https://user-images.githubusercontent.com/64197688/195723621-2c7b1540-e913-4e5a-9069-5d93d93ff275.png" width="1000px">
+
+
