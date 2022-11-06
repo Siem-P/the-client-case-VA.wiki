@@ -8,7 +8,7 @@ Je leert hoe je aan de hand van een user story een (gedeelte van een) website ka
 
 ## Start van de opdracht
 
-Voor deze opdracht moesten wij een organisatie kiezen waarvoor wij een oplossing moesten maken. Als organisatie heb ik Vervoerregio Amsterdam gekozen, omdat mij dit wel interessant uitdagend leek.
+Voor deze opdracht moesten wij een organisatie kiezen waarvoor wij een oplossing moesten maken. Als organisatie heb ik Vervoerregio Amsterdam gekozen, omdat mij dit wel interessant en uitdagend leek.
 
 ### Mijn user story:
 
