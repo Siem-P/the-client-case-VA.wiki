@@ -1,4 +1,0 @@
-Feedback:
-
-(dag, tijd):
-- (feedback)
